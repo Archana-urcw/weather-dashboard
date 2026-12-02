@@ -21,7 +21,7 @@ button:disabled { opacity: 0.6; }
 }
 .weather-icon {
   font-size: 55px;
-  margin: 10px o;
+  margin: 10px 0;
 }
 .day p:first-of-type {
   font-size: 28px;
