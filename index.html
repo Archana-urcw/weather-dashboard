@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>🌤️ Weather Dashboard</h1>
+  <p class="sub">Search any city for live weather</p>
+
+  <form id="form">
+    <input id="city" type="text" placeholder="Type city... e.g. Chennai" autocomplete="off">
+    <button id="searchBtn" type="submit">Search</button>
+  </form>
+
+  <p id="status">Type a city and click Search.</p>
+
+  <section id="current" class="current hidden">
+    <h2 id="cityName"></h2>
+    <p id="weatherIcon" class="weather-icon"></p>
+    <p id="temp" class="temp"></p>
+    <p id="condition"></p>
+  </section>
+
+  <h3 id="forecastTitle" class="hidden">5-Day Forecast</h3>
+  <div id="forecast" class="forecast"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
